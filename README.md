@@ -6,7 +6,7 @@ A small, static weather app that uses each user's own API key (**BYOK — Bring 
 
 ![Skyline screenshot](og-preview.png)
 
-**Stack:** HTML5 + CSS3 + vanilla JavaScript, in four plain files (`index.html`, `styles.css`, `logic.js`, `app.js`). No frameworks, no build step, no dependencies to install.
+**Stack:** HTML5 + CSS3 + vanilla JavaScript, in five plain files (`index.html`, `styles.css`, `logic.js`, `theme-init.js`, `app.js`). No frameworks, no build step, no dependencies to install.
 
 ## Why this exists
 
@@ -31,7 +31,7 @@ A weather app is a well-worn exercise, so the interesting part here is the acces
 
 ## Tech stack
 
-Four files, one job each:
+Five files, one job each:
 
 | File | Contents |
 |---|---|
