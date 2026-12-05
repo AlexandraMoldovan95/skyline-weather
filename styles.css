@@ -113,6 +113,8 @@ body {
   text-shadow: 0 1px 0 var(--footer-halo, rgba(255, 255, 255, 0.35));
 }
 :root[data-theme="dark"] .site-footer { --footer-halo: rgba(0, 0, 0, 0.35); }
+/* Second line: who built it, and a link to the case study on the portfolio. */
+.site-footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ============================================
    ANIMATED BACKGROUND SKY

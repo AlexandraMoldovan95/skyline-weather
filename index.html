@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Skyline — Weather App with your own API key</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="description" content="Skyline shows you real-time weather using your own OpenWeatherMap API key — no account, no middleman server, your data stays in your browser.">
+<meta name="description" content="Skyline shows the current weather with your own OpenWeatherMap API key. No account, no server in between, and your key stays in your browser.">
 
 <!-- Open Graph / preview for sharing the link -->
 <meta property="og:title" content="Skyline — Weather">
-<meta property="og:description" content="Your weather, straight from OpenWeatherMap. Uses your own API key — no middleman server.">
+<meta property="og:description" content="The current weather, straight from OpenWeatherMap, with your own API key. No server in between.">
 <meta property="og:image" content="https://skyline-weatherapp-c67411.netlify.app/og-preview.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://skyline-weatherapp-c67411.netlify.app/">
@@ -47,11 +47,11 @@
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         </button>
       </div>
-      <div class="card__eyebrow">Step 1 of 3</div>
+      <div class="card__eyebrow">Skyline Weather</div>
       <h1 class="card__title">Connect your key</h1>
       <p class="card__subtitle">
         Skyline reads the weather straight from <strong>OpenWeatherMap</strong>.
-        Your key stays only in this browser — it never passes through any server of ours.
+        Your key stays in this browser; Skyline has no server of its own.
       </p>
 
       <button type="button" id="try-demo-btn" class="btn btn--primary btn--demo">Try the demo (no key needed)</button>
@@ -154,7 +154,10 @@
     </div>
   </main>
 
-  <footer class="site-footer">Skyline · MIT license</footer>
+  <footer class="site-footer">
+    Skyline · MIT license<br>
+    Built by Alexandra Moldovan with Claude Cowork and Claude Code · <a href="https://alexandra-moldovan.netlify.app/projects/skyline-weather.html">Case study</a>
+  </footer>
 
 <script src="app.js"></script>
 </body>
